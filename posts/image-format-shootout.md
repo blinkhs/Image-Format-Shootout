@@ -77,10 +77,7 @@ For a modern website, I would consider serving AVIF first, WebP as another optio
 
 ## References
 
-- MDN Web Docs. "Image File Type and Format Guide." https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types
-- Google Developers. "WebP." https://developers.google.com/speed/webp
-- Alliance for Open Media. "AV1 Image File Format (AVIF)." https://aomedia.org/specifications/avif/
-- Cloudinary. "Developer Getting Started Guide." https://cloudinary.com/documentation/cloudinary_developer_get_started
-- HTTP Archive. "Media." *2021 Web Almanac*. https://almanac.httparchive.org/en/2021/media
-- HTTP Archive. "Media." *2024 Web Almanac*. https://almanac.httparchive.org/en/2024/media
-- Millman, Nicole. "Why JPEGs Still Rule the Web." *IEEE Spectrum*. https://spectrum.ieee.org/jpeg-image-format-history
+- [https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types)
+- [https://developers.google.com/speed/webp](https://developers.google.com/speed/webp)
+- [https://aomedia.org/specifications/avif/](https://aomedia.org/specifications/avif/)
+- [https://cloudinary.com/documentation/cloudinary_developer_get_started](https://cloudinary.com/documentation/cloudinary_developer_get_started)
